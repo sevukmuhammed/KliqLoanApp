@@ -8,14 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		37A669A32D4FA2C200F9122F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669A22D4FA2C200F9122F /* AppDelegate.swift */; };
-		37A669A52D4FA2C200F9122F /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669A42D4FA2C200F9122F /* SceneDelegate.swift */; };
-		37A669A72D4FA2C200F9122F /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669A62D4FA2C200F9122F /* ViewController.swift */; };
-		37A669AA2D4FA2C200F9122F /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 37A669A92D4FA2C200F9122F /* Base */; };
 		37A669AC2D4FA2C300F9122F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37A669AB2D4FA2C300F9122F /* Assets.xcassets */; };
 		37A669AF2D4FA2C300F9122F /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 37A669AE2D4FA2C300F9122F /* Base */; };
 		37A669BA2D4FA2C300F9122F /* KliqLoanAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669B92D4FA2C300F9122F /* KliqLoanAppTests.swift */; };
 		37A669C42D4FA2C300F9122F /* KliqLoanAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669C32D4FA2C300F9122F /* KliqLoanAppUITests.swift */; };
 		37A669C62D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669C52D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift */; };
+		37A669D72D4FA58200F9122F /* loans.json in Resources */ = {isa = PBXBuildFile; fileRef = 37A669D62D4FA3F100F9122F /* loans.json */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,9 +36,6 @@
 /* Begin PBXFileReference section */
 		37A6699F2D4FA2C200F9122F /* KliqLoanApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KliqLoanApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		37A669A22D4FA2C200F9122F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		37A669A42D4FA2C200F9122F /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		37A669A62D4FA2C200F9122F /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		37A669A92D4FA2C200F9122F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		37A669AB2D4FA2C300F9122F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		37A669AE2D4FA2C300F9122F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		37A669B02D4FA2C300F9122F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -49,6 +44,7 @@
 		37A669BF2D4FA2C300F9122F /* KliqLoanAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = KliqLoanAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		37A669C32D4FA2C300F9122F /* KliqLoanAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KliqLoanAppUITests.swift; sourceTree = "<group>"; };
 		37A669C52D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KliqLoanAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		37A669D62D4FA3F100F9122F /* loans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = loans.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,13 +95,13 @@
 		37A669A12D4FA2C200F9122F /* KliqLoanApp */ = {
 			isa = PBXGroup;
 			children = (
-				37A669A22D4FA2C200F9122F /* AppDelegate.swift */,
-				37A669A42D4FA2C200F9122F /* SceneDelegate.swift */,
-				37A669A62D4FA2C200F9122F /* ViewController.swift */,
-				37A669A82D4FA2C200F9122F /* Main.storyboard */,
+				CA14CC352FB4C0B100A46655 /* App */,
+				CA14CC362FB4C0BA00A46655 /* Features */,
+				CA14CC382FB4C10D00A46655 /* Resources */,
+				CA14CC372FB4C0C900A46655 /* Shared */,
 				37A669AB2D4FA2C300F9122F /* Assets.xcassets */,
-				37A669AD2D4FA2C300F9122F /* LaunchScreen.storyboard */,
 				37A669B02D4FA2C300F9122F /* Info.plist */,
+				37A669AD2D4FA2C300F9122F /* LaunchScreen.storyboard */,
 			);
 			path = KliqLoanApp;
 			sourceTree = "<group>";
@@ -125,6 +121,44 @@
 				37A669C52D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift */,
 			);
 			path = KliqLoanAppUITests;
+			sourceTree = "<group>";
+		};
+		CA14CC352FB4C0B100A46655 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				37A669A22D4FA2C200F9122F /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CA14CC362FB4C0BA00A46655 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC392FB4C19E00A46655 /* Home */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		CA14CC372FB4C0C900A46655 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CA14CC382FB4C10D00A46655 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				37A669D62D4FA3F100F9122F /* loans.json */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CA14CC392FB4C19E00A46655 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Home;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -233,7 +267,7 @@
 			files = (
 				37A669AC2D4FA2C300F9122F /* Assets.xcassets in Resources */,
 				37A669AF2D4FA2C300F9122F /* Base in Resources */,
-				37A669AA2D4FA2C200F9122F /* Base in Resources */,
+				37A669D72D4FA58200F9122F /* loans.json in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -258,9 +292,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				37A669A72D4FA2C200F9122F /* ViewController.swift in Sources */,
 				37A669A32D4FA2C200F9122F /* AppDelegate.swift in Sources */,
-				37A669A52D4FA2C200F9122F /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -297,14 +329,6 @@
 /* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
-		37A669A82D4FA2C200F9122F /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				37A669A92D4FA2C200F9122F /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		37A669AD2D4FA2C300F9122F /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -447,9 +471,10 @@
 				INFOPLIST_FILE = KliqLoanApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -475,9 +500,10 @@
 				INFOPLIST_FILE = KliqLoanApp/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
