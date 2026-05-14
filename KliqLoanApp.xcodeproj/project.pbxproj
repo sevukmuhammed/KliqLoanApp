@@ -7,13 +7,59 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		37A669A32D4FA2C200F9122F /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669A22D4FA2C200F9122F /* AppDelegate.swift */; };
 		37A669AC2D4FA2C300F9122F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37A669AB2D4FA2C300F9122F /* Assets.xcassets */; };
 		37A669AF2D4FA2C300F9122F /* Base in Resources */ = {isa = PBXBuildFile; fileRef = 37A669AE2D4FA2C300F9122F /* Base */; };
 		37A669BA2D4FA2C300F9122F /* KliqLoanAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669B92D4FA2C300F9122F /* KliqLoanAppTests.swift */; };
 		37A669C42D4FA2C300F9122F /* KliqLoanAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669C32D4FA2C300F9122F /* KliqLoanAppUITests.swift */; };
 		37A669C62D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 37A669C52D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift */; };
 		37A669D72D4FA58200F9122F /* loans.json in Resources */ = {isa = PBXBuildFile; fileRef = 37A669D62D4FA3F100F9122F /* loans.json */; };
+		CA14CC5B2FB4C78200A46655 /* KliqLoanApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC5A2FB4C78200A46655 /* KliqLoanApp.swift */; };
+		CA14CC5D2FB4C8A100A46655 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC5C2FB4C8A100A46655 /* LoginView.swift */; };
+		CA14CC5F2FB4C9FA00A46655 /* ColorProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC5E2FB4C9FA00A46655 /* ColorProvider.swift */; };
+		CA14CC612FB4CA8A00A46655 /* FontProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC602FB4CA8A00A46655 /* FontProvider.swift */; };
+		CA14CC632FB4CB3100A46655 /* Validator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC622FB4CB3100A46655 /* Validator.swift */; };
+		CA14CC652FB4DE6D00A46655 /* FormField.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC642FB4DE6D00A46655 /* FormField.swift */; };
+		CA14CC672FB4E37700A46655 /* AppButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC662FB4E37700A46655 /* AppButton.swift */; };
+		CA14CC692FB4E54900A46655 /* BaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC682FB4E54900A46655 /* BaseViewModel.swift */; };
+		CA14CC6B2FB4E89500A46655 /* LoginViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC6A2FB4E89500A46655 /* LoginViewModel.swift */; };
+		CA14CC6D2FB4E9FD00A46655 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC6C2FB4E9FD00A46655 /* SessionManager.swift */; };
+		CA14CC6F2FB4EAC500A46655 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC6E2FB4EAC500A46655 /* AuthService.swift */; };
+		CA14CC712FB4EAF100A46655 /* AuthServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC702FB4EAF100A46655 /* AuthServiceProtocol.swift */; };
+		CA14CC732FB4EED600A46655 /* LoginComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC722FB4EED600A46655 /* LoginComposer.swift */; };
+		CA14CC752FB4F36F00A46655 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC742FB4F36F00A46655 /* RootView.swift */; };
+		CA14CC772FB4F40200A46655 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC762FB4F40200A46655 /* HomeView.swift */; };
+		CA14CC792FB5009900A46655 /* Loan.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC782FB5009900A46655 /* Loan.swift */; };
+		CA14CC7B2FB503FD00A46655 /* LoanService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC7A2FB503FD00A46655 /* LoanService.swift */; };
+		CA14CC7D2FB5043000A46655 /* LoanServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC7C2FB5043000A46655 /* LoanServiceProtocol.swift */; };
+		CA14CC7F2FB5059100A46655 /* LoanProcessingStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC7E2FB5059100A46655 /* LoanProcessingStrategy.swift */; };
+		CA14CC812FB505D700A46655 /* PersonalLoanStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC802FB505D700A46655 /* PersonalLoanStrategy.swift */; };
+		CA14CC832FB5060A00A46655 /* LoanManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC822FB5060A00A46655 /* LoanManager.swift */; };
+		CA14CC852FB5067F00A46655 /* MortgageLoanStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC842FB5067F00A46655 /* MortgageLoanStrategy.swift */; };
+		CA14CC872FB506CD00A46655 /* AutoLoanStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC862FB506CD00A46655 /* AutoLoanStrategy.swift */; };
+		CA14CC892FB5072F00A46655 /* BusinessLoanStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC882FB5072F00A46655 /* BusinessLoanStrategy.swift */; };
+		CA14CC8B2FB5080A00A46655 /* LoanStrategyFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC8A2FB5080A00A46655 /* LoanStrategyFactory.swift */; };
+		CA14CC8D2FB5082E00A46655 /* LoanStrategyFactoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC8C2FB5082E00A46655 /* LoanStrategyFactoryProtocol.swift */; };
+		CA14CC8F2FB508AC00A46655 /* ProcessLoansUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC8E2FB508AC00A46655 /* ProcessLoansUseCase.swift */; };
+		CA14CC912FB508CD00A46655 /* ProcessLoansUseCaseProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC902FB508CD00A46655 /* ProcessLoansUseCaseProtocol.swift */; };
+		CA14CC932FB5094700A46655 /* LoanRepositoryProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC922FB5094700A46655 /* LoanRepositoryProtocol.swift */; };
+		CA14CC952FB50B8D00A46655 /* LoanRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC942FB50B8D00A46655 /* LoanRepository.swift */; };
+		CA14CC972FB50D7200A46655 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC962FB50D7200A46655 /* HomeViewModel.swift */; };
+		CA14CC992FB520CA00A46655 /* HomeComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC982FB520CA00A46655 /* HomeComposer.swift */; };
+		CA14CC9B2FB527E400A46655 /* LoanCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC9A2FB527E400A46655 /* LoanCard.swift */; };
+		CA14CC9D2FB52BC900A46655 /* Loan+Display.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC9C2FB52BC900A46655 /* Loan+Display.swift */; };
+		CA14CCA02FB52CD500A46655 /* BadgeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CC9F2FB52CD500A46655 /* BadgeView.swift */; };
+		CA14CCA22FB52FFF00A46655 /* View+OnFirstAppear.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCA12FB52FFF00A46655 /* View+OnFirstAppear.swift */; };
+		CA14CCA42FB533AD00A46655 /* NavigationRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCA32FB533AD00A46655 /* NavigationRouter.swift */; };
+		CA14CCA62FB5367100A46655 /* View+AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCA52FB5367100A46655 /* View+AppEnvironment.swift */; };
+		CA14CCA82FB539AA00A46655 /* LoanDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCA72FB539AA00A46655 /* LoanDetailView.swift */; };
+		CA14CCAA2FB53A5700A46655 /* LoanDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCA92FB53A5700A46655 /* LoanDetailViewModel.swift */; };
+		CA14CCAC2FB53CA500A46655 /* LoanDetailComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCAB2FB53CA500A46655 /* LoanDetailComposer.swift */; };
+		CA14CCB42FB5CEDA00A46655 /* Mocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCB32FB5CEDA00A46655 /* Mocks.swift */; };
+		CA14CCB62FB5CF1800A46655 /* LoanModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCB52FB5CF1800A46655 /* LoanModelTests.swift */; };
+		CA14CCB82FB5CF3500A46655 /* StrategyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCB72FB5CF3500A46655 /* StrategyTests.swift */; };
+		CA14CCBA2FB5CF5800A46655 /* ValidationTest.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCB92FB5CF5800A46655 /* ValidationTest.swift */; };
+		CA14CCBC2FB5CF8000A46655 /* ProcessLoansUseCaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCBB2FB5CF8000A46655 /* ProcessLoansUseCaseTests.swift */; };
+		CA14CCBE2FB5CF9600A46655 /* ViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA14CCBD2FB5CF9600A46655 /* ViewModelTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -35,7 +81,6 @@
 
 /* Begin PBXFileReference section */
 		37A6699F2D4FA2C200F9122F /* KliqLoanApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = KliqLoanApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		37A669A22D4FA2C200F9122F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		37A669AB2D4FA2C300F9122F /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		37A669AE2D4FA2C300F9122F /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		37A669B02D4FA2C300F9122F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
@@ -45,6 +90,53 @@
 		37A669C32D4FA2C300F9122F /* KliqLoanAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KliqLoanAppUITests.swift; sourceTree = "<group>"; };
 		37A669C52D4FA2C300F9122F /* KliqLoanAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KliqLoanAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
 		37A669D62D4FA3F100F9122F /* loans.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = loans.json; sourceTree = "<group>"; };
+		CA14CC5A2FB4C78200A46655 /* KliqLoanApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KliqLoanApp.swift; sourceTree = "<group>"; };
+		CA14CC5C2FB4C8A100A46655 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		CA14CC5E2FB4C9FA00A46655 /* ColorProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ColorProvider.swift; sourceTree = "<group>"; };
+		CA14CC602FB4CA8A00A46655 /* FontProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontProvider.swift; sourceTree = "<group>"; };
+		CA14CC622FB4CB3100A46655 /* Validator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Validator.swift; sourceTree = "<group>"; };
+		CA14CC642FB4DE6D00A46655 /* FormField.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FormField.swift; sourceTree = "<group>"; };
+		CA14CC662FB4E37700A46655 /* AppButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppButton.swift; sourceTree = "<group>"; };
+		CA14CC682FB4E54900A46655 /* BaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewModel.swift; sourceTree = "<group>"; };
+		CA14CC6A2FB4E89500A46655 /* LoginViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginViewModel.swift; sourceTree = "<group>"; };
+		CA14CC6C2FB4E9FD00A46655 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		CA14CC6E2FB4EAC500A46655 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		CA14CC702FB4EAF100A46655 /* AuthServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthServiceProtocol.swift; sourceTree = "<group>"; };
+		CA14CC722FB4EED600A46655 /* LoginComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginComposer.swift; sourceTree = "<group>"; };
+		CA14CC742FB4F36F00A46655 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		CA14CC762FB4F40200A46655 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CA14CC782FB5009900A46655 /* Loan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Loan.swift; sourceTree = "<group>"; };
+		CA14CC7A2FB503FD00A46655 /* LoanService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanService.swift; sourceTree = "<group>"; };
+		CA14CC7C2FB5043000A46655 /* LoanServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanServiceProtocol.swift; sourceTree = "<group>"; };
+		CA14CC7E2FB5059100A46655 /* LoanProcessingStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanProcessingStrategy.swift; sourceTree = "<group>"; };
+		CA14CC802FB505D700A46655 /* PersonalLoanStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonalLoanStrategy.swift; sourceTree = "<group>"; };
+		CA14CC822FB5060A00A46655 /* LoanManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanManager.swift; sourceTree = "<group>"; };
+		CA14CC842FB5067F00A46655 /* MortgageLoanStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MortgageLoanStrategy.swift; sourceTree = "<group>"; };
+		CA14CC862FB506CD00A46655 /* AutoLoanStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoLoanStrategy.swift; sourceTree = "<group>"; };
+		CA14CC882FB5072F00A46655 /* BusinessLoanStrategy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessLoanStrategy.swift; sourceTree = "<group>"; };
+		CA14CC8A2FB5080A00A46655 /* LoanStrategyFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanStrategyFactory.swift; sourceTree = "<group>"; };
+		CA14CC8C2FB5082E00A46655 /* LoanStrategyFactoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanStrategyFactoryProtocol.swift; sourceTree = "<group>"; };
+		CA14CC8E2FB508AC00A46655 /* ProcessLoansUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessLoansUseCase.swift; sourceTree = "<group>"; };
+		CA14CC902FB508CD00A46655 /* ProcessLoansUseCaseProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessLoansUseCaseProtocol.swift; sourceTree = "<group>"; };
+		CA14CC922FB5094700A46655 /* LoanRepositoryProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanRepositoryProtocol.swift; sourceTree = "<group>"; };
+		CA14CC942FB50B8D00A46655 /* LoanRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanRepository.swift; sourceTree = "<group>"; };
+		CA14CC962FB50D7200A46655 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		CA14CC982FB520CA00A46655 /* HomeComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeComposer.swift; sourceTree = "<group>"; };
+		CA14CC9A2FB527E400A46655 /* LoanCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanCard.swift; sourceTree = "<group>"; };
+		CA14CC9C2FB52BC900A46655 /* Loan+Display.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Loan+Display.swift"; sourceTree = "<group>"; };
+		CA14CC9F2FB52CD500A46655 /* BadgeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BadgeView.swift; sourceTree = "<group>"; };
+		CA14CCA12FB52FFF00A46655 /* View+OnFirstAppear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+OnFirstAppear.swift"; sourceTree = "<group>"; };
+		CA14CCA32FB533AD00A46655 /* NavigationRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationRouter.swift; sourceTree = "<group>"; };
+		CA14CCA52FB5367100A46655 /* View+AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+AppEnvironment.swift"; sourceTree = "<group>"; };
+		CA14CCA72FB539AA00A46655 /* LoanDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanDetailView.swift; sourceTree = "<group>"; };
+		CA14CCA92FB53A5700A46655 /* LoanDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanDetailViewModel.swift; sourceTree = "<group>"; };
+		CA14CCAB2FB53CA500A46655 /* LoanDetailComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanDetailComposer.swift; sourceTree = "<group>"; };
+		CA14CCB32FB5CEDA00A46655 /* Mocks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mocks.swift; sourceTree = "<group>"; };
+		CA14CCB52FB5CF1800A46655 /* LoanModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoanModelTests.swift; sourceTree = "<group>"; };
+		CA14CCB72FB5CF3500A46655 /* StrategyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StrategyTests.swift; sourceTree = "<group>"; };
+		CA14CCB92FB5CF5800A46655 /* ValidationTest.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ValidationTest.swift; sourceTree = "<group>"; };
+		CA14CCBB2FB5CF8000A46655 /* ProcessLoansUseCaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProcessLoansUseCaseTests.swift; sourceTree = "<group>"; };
+		CA14CCBD2FB5CF9600A46655 /* ViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -110,6 +202,12 @@
 			isa = PBXGroup;
 			children = (
 				37A669B92D4FA2C300F9122F /* KliqLoanAppTests.swift */,
+				CA14CCB32FB5CEDA00A46655 /* Mocks.swift */,
+				CA14CCB52FB5CF1800A46655 /* LoanModelTests.swift */,
+				CA14CCB72FB5CF3500A46655 /* StrategyTests.swift */,
+				CA14CCB92FB5CF5800A46655 /* ValidationTest.swift */,
+				CA14CCBB2FB5CF8000A46655 /* ProcessLoansUseCaseTests.swift */,
+				CA14CCBD2FB5CF9600A46655 /* ViewModelTests.swift */,
 			);
 			path = KliqLoanAppTests;
 			sourceTree = "<group>";
@@ -126,7 +224,9 @@
 		CA14CC352FB4C0B100A46655 /* App */ = {
 			isa = PBXGroup;
 			children = (
-				37A669A22D4FA2C200F9122F /* AppDelegate.swift */,
+				CA14CC5A2FB4C78200A46655 /* KliqLoanApp.swift */,
+				CA14CCA32FB533AD00A46655 /* NavigationRouter.swift */,
+				CA14CC742FB4F36F00A46655 /* RootView.swift */,
 			);
 			path = App;
 			sourceTree = "<group>";
@@ -134,7 +234,9 @@
 		CA14CC362FB4C0BA00A46655 /* Features */ = {
 			isa = PBXGroup;
 			children = (
+				CA14CC3E2FB4C3BB00A46655 /* Login */,
 				CA14CC392FB4C19E00A46655 /* Home */,
+				CA14CC4A2FB4C4B300A46655 /* LoanDetail */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -142,6 +244,11 @@
 		CA14CC372FB4C0C900A46655 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
+				CA14CC4D2FB4C51300A46655 /* Base */,
+				CA14CC4E2FB4C51900A46655 /* Components */,
+				CA14CC4F2FB4C51F00A46655 /* Extensions */,
+				CA14CC502FB4C52700A46655 /* Providers */,
+				CA14CC512FB4C52F00A46655 /* Services */,
 			);
 			path = Shared;
 			sourceTree = "<group>";
@@ -157,8 +264,239 @@
 		CA14CC392FB4C19E00A46655 /* Home */ = {
 			isa = PBXGroup;
 			children = (
+				CA14CC432FB4C40B00A46655 /* Data */,
+				CA14CC442FB4C41000A46655 /* Domain */,
+				CA14CC452FB4C41600A46655 /* View */,
+				CA14CC462FB4C41B00A46655 /* ViewModel */,
+				CA14CC982FB520CA00A46655 /* HomeComposer.swift */,
 			);
 			path = Home;
+			sourceTree = "<group>";
+		};
+		CA14CC3E2FB4C3BB00A46655 /* Login */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC3F2FB4C3E800A46655 /* Data */,
+				CA14CC402FB4C3F000A46655 /* Domain */,
+				CA14CC412FB4C3F700A46655 /* View */,
+				CA14CC422FB4C3FD00A46655 /* ViewModel */,
+				CA14CC722FB4EED600A46655 /* LoginComposer.swift */,
+			);
+			path = Login;
+			sourceTree = "<group>";
+		};
+		CA14CC3F2FB4C3E800A46655 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC582FB4C5CA00A46655 /* Services */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		CA14CC402FB4C3F000A46655 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC592FB4C5D800A46655 /* Protocols */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		CA14CC412FB4C3F700A46655 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC5C2FB4C8A100A46655 /* LoginView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CA14CC422FB4C3FD00A46655 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC6A2FB4E89500A46655 /* LoginViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		CA14CC432FB4C40B00A46655 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC522FB4C55B00A46655 /* Models */,
+				CA14CC542FB4C56C00A46655 /* Repositories */,
+				CA14CC532FB4C56300A46655 /* Services */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		CA14CC442FB4C41000A46655 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC572FB4C5AA00A46655 /* UseCases */,
+				CA14CC562FB4C59C00A46655 /* Strategies */,
+				CA14CC552FB4C59000A46655 /* Protocols */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		CA14CC452FB4C41600A46655 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC762FB4F40200A46655 /* HomeView.swift */,
+				CA14CC9A2FB527E400A46655 /* LoanCard.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CA14CC462FB4C41B00A46655 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC962FB50D7200A46655 /* HomeViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		CA14CC4A2FB4C4B300A46655 /* LoanDetail */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC4B2FB4C4EE00A46655 /* View */,
+				CA14CC4C2FB4C4F300A46655 /* ViewModel */,
+				CA14CCAB2FB53CA500A46655 /* LoanDetailComposer.swift */,
+			);
+			path = LoanDetail;
+			sourceTree = "<group>";
+		};
+		CA14CC4B2FB4C4EE00A46655 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CCA72FB539AA00A46655 /* LoanDetailView.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CA14CC4C2FB4C4F300A46655 /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CCA92FB53A5700A46655 /* LoanDetailViewModel.swift */,
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		CA14CC4D2FB4C51300A46655 /* Base */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC682FB4E54900A46655 /* BaseViewModel.swift */,
+			);
+			path = Base;
+			sourceTree = "<group>";
+		};
+		CA14CC4E2FB4C51900A46655 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC642FB4DE6D00A46655 /* FormField.swift */,
+				CA14CC662FB4E37700A46655 /* AppButton.swift */,
+				CA14CC9F2FB52CD500A46655 /* BadgeView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		CA14CC4F2FB4C51F00A46655 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CCA12FB52FFF00A46655 /* View+OnFirstAppear.swift */,
+				CA14CCA52FB5367100A46655 /* View+AppEnvironment.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		CA14CC502FB4C52700A46655 /* Providers */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC5E2FB4C9FA00A46655 /* ColorProvider.swift */,
+				CA14CC602FB4CA8A00A46655 /* FontProvider.swift */,
+				CA14CC622FB4CB3100A46655 /* Validator.swift */,
+			);
+			path = Providers;
+			sourceTree = "<group>";
+		};
+		CA14CC512FB4C52F00A46655 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC6C2FB4E9FD00A46655 /* SessionManager.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CA14CC522FB4C55B00A46655 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC782FB5009900A46655 /* Loan.swift */,
+				CA14CC9C2FB52BC900A46655 /* Loan+Display.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CA14CC532FB4C56300A46655 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC7A2FB503FD00A46655 /* LoanService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CA14CC542FB4C56C00A46655 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC942FB50B8D00A46655 /* LoanRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		CA14CC552FB4C59000A46655 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC7C2FB5043000A46655 /* LoanServiceProtocol.swift */,
+				CA14CC8C2FB5082E00A46655 /* LoanStrategyFactoryProtocol.swift */,
+				CA14CC902FB508CD00A46655 /* ProcessLoansUseCaseProtocol.swift */,
+				CA14CC922FB5094700A46655 /* LoanRepositoryProtocol.swift */,
+			);
+			path = Protocols;
+			sourceTree = "<group>";
+		};
+		CA14CC562FB4C59C00A46655 /* Strategies */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC7E2FB5059100A46655 /* LoanProcessingStrategy.swift */,
+				CA14CC802FB505D700A46655 /* PersonalLoanStrategy.swift */,
+				CA14CC822FB5060A00A46655 /* LoanManager.swift */,
+				CA14CC842FB5067F00A46655 /* MortgageLoanStrategy.swift */,
+				CA14CC862FB506CD00A46655 /* AutoLoanStrategy.swift */,
+				CA14CC882FB5072F00A46655 /* BusinessLoanStrategy.swift */,
+				CA14CC8A2FB5080A00A46655 /* LoanStrategyFactory.swift */,
+			);
+			path = Strategies;
+			sourceTree = "<group>";
+		};
+		CA14CC572FB4C5AA00A46655 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC8E2FB508AC00A46655 /* ProcessLoansUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		CA14CC582FB4C5CA00A46655 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC6E2FB4EAC500A46655 /* AuthService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CA14CC592FB4C5D800A46655 /* Protocols */ = {
+			isa = PBXGroup;
+			children = (
+				CA14CC702FB4EAF100A46655 /* AuthServiceProtocol.swift */,
+			);
+			path = Protocols;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -292,7 +630,47 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				37A669A32D4FA2C200F9122F /* AppDelegate.swift in Sources */,
+				CA14CC652FB4DE6D00A46655 /* FormField.swift in Sources */,
+				CA14CC8B2FB5080A00A46655 /* LoanStrategyFactory.swift in Sources */,
+				CA14CC832FB5060A00A46655 /* LoanManager.swift in Sources */,
+				CA14CC972FB50D7200A46655 /* HomeViewModel.swift in Sources */,
+				CA14CC5F2FB4C9FA00A46655 /* ColorProvider.swift in Sources */,
+				CA14CC612FB4CA8A00A46655 /* FontProvider.swift in Sources */,
+				CA14CC992FB520CA00A46655 /* HomeComposer.swift in Sources */,
+				CA14CC6F2FB4EAC500A46655 /* AuthService.swift in Sources */,
+				CA14CC5D2FB4C8A100A46655 /* LoginView.swift in Sources */,
+				CA14CC8D2FB5082E00A46655 /* LoanStrategyFactoryProtocol.swift in Sources */,
+				CA14CC852FB5067F00A46655 /* MortgageLoanStrategy.swift in Sources */,
+				CA14CC872FB506CD00A46655 /* AutoLoanStrategy.swift in Sources */,
+				CA14CCA42FB533AD00A46655 /* NavigationRouter.swift in Sources */,
+				CA14CC732FB4EED600A46655 /* LoginComposer.swift in Sources */,
+				CA14CCA62FB5367100A46655 /* View+AppEnvironment.swift in Sources */,
+				CA14CC932FB5094700A46655 /* LoanRepositoryProtocol.swift in Sources */,
+				CA14CCAC2FB53CA500A46655 /* LoanDetailComposer.swift in Sources */,
+				CA14CC712FB4EAF100A46655 /* AuthServiceProtocol.swift in Sources */,
+				CA14CC7B2FB503FD00A46655 /* LoanService.swift in Sources */,
+				CA14CCA82FB539AA00A46655 /* LoanDetailView.swift in Sources */,
+				CA14CC5B2FB4C78200A46655 /* KliqLoanApp.swift in Sources */,
+				CA14CC912FB508CD00A46655 /* ProcessLoansUseCaseProtocol.swift in Sources */,
+				CA14CC7F2FB5059100A46655 /* LoanProcessingStrategy.swift in Sources */,
+				CA14CC692FB4E54900A46655 /* BaseViewModel.swift in Sources */,
+				CA14CC952FB50B8D00A46655 /* LoanRepository.swift in Sources */,
+				CA14CC9D2FB52BC900A46655 /* Loan+Display.swift in Sources */,
+				CA14CC892FB5072F00A46655 /* BusinessLoanStrategy.swift in Sources */,
+				CA14CC632FB4CB3100A46655 /* Validator.swift in Sources */,
+				CA14CCA02FB52CD500A46655 /* BadgeView.swift in Sources */,
+				CA14CC9B2FB527E400A46655 /* LoanCard.swift in Sources */,
+				CA14CC6B2FB4E89500A46655 /* LoginViewModel.swift in Sources */,
+				CA14CC672FB4E37700A46655 /* AppButton.swift in Sources */,
+				CA14CC7D2FB5043000A46655 /* LoanServiceProtocol.swift in Sources */,
+				CA14CC772FB4F40200A46655 /* HomeView.swift in Sources */,
+				CA14CC6D2FB4E9FD00A46655 /* SessionManager.swift in Sources */,
+				CA14CC812FB505D700A46655 /* PersonalLoanStrategy.swift in Sources */,
+				CA14CC8F2FB508AC00A46655 /* ProcessLoansUseCase.swift in Sources */,
+				CA14CCA22FB52FFF00A46655 /* View+OnFirstAppear.swift in Sources */,
+				CA14CCAA2FB53A5700A46655 /* LoanDetailViewModel.swift in Sources */,
+				CA14CC792FB5009900A46655 /* Loan.swift in Sources */,
+				CA14CC752FB4F36F00A46655 /* RootView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -300,7 +678,13 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				CA14CCB82FB5CF3500A46655 /* StrategyTests.swift in Sources */,
+				CA14CCBA2FB5CF5800A46655 /* ValidationTest.swift in Sources */,
+				CA14CCB62FB5CF1800A46655 /* LoanModelTests.swift in Sources */,
 				37A669BA2D4FA2C300F9122F /* KliqLoanAppTests.swift in Sources */,
+				CA14CCB42FB5CEDA00A46655 /* Mocks.swift in Sources */,
+				CA14CCBE2FB5CF9600A46655 /* ViewModelTests.swift in Sources */,
+				CA14CCBC2FB5CF8000A46655 /* ProcessLoansUseCaseTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
